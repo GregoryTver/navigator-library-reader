@@ -1,0 +1,9 @@
+.git
+.gitignore
+.dockerignore
+docker-compose.yml
+RULES.md
+DECISION-MAP.md
+screenshots/
+Thumbs.db
+.DS_Store

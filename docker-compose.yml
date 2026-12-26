@@ -1,0 +1,9 @@
+# Запуск:  docker compose up -d --build   → навигатор на http://localhost:8100
+# Остановка: docker compose down
+services:
+  web:
+    build: .
+    container_name: navigator-library-reader
+    ports:
+      - "8100:80"
+    restart: unless-stopped
